@@ -85,12 +85,12 @@ diff --git a/src/conf_render/ffmpeg.py b/src/conf_render/ffmpeg.py
 diff --git a/src/conf_render/probe.py b/src/conf_render/probe.py
 --- a/src/conf_render/probe.py
 +++ b/src/conf_render/probe.py
-@@ -30,6 +30,7 @@
-     audio_codec: str | None = None
-     audio_sample_rate: str | None = None
+@@ -32,6 +32,7 @@
      audio_channels: int | None = None
+     video_duration_ms: int | None = None
+     audio_duration_ms: int | None = None
 +    chunk_durations_ms: tuple[int, ...] = ()
-
+ 
      def to_dict(self) -> dict[str, object]:
          value = asdict(self)
 @@ -138,6 +139,7 @@

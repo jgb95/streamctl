@@ -47,7 +47,7 @@ var confRenderFFmpegCompatibilityPatch string
 const (
 	gpuWorkerSSHKeyPath  = "/var/lib/streamctl/gpu-worker-ssh-key"
 	confRenderRepository = "https://github.com/jgb95/conf-render.git"
-	confRenderRevision   = "547f5f4be89d87034e2bfb4ea293db1fa621aa39"
+	confRenderRevision   = "d1d6595e353917381106499d676c31b2bebad291"
 )
 
 type Handler struct {
